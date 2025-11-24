@@ -6,10 +6,15 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXFileReference section */
+		59BCE3682EBD41D0003E6F81 /* System Manager.playground */ = {isa = PBXFileReference; lastKnownFileType = file.playground; path = "System Manager.playground"; sourceTree = "<group>"; xcLanguageSpecificationIdentifier = xcode.lang.swift; };
+/* End PBXFileReference section */
+
 /* Begin PBXGroup section */
 		59BCE3602EBD4190003E6F81 = {
 			isa = PBXGroup;
 			children = (
+				59BCE3682EBD41D0003E6F81 /* System Manager.playground */,
 			);
 			sourceTree = "<group>";
 		};
